@@ -33,6 +33,8 @@ class TozoSessionTest {
         assertTrue(session.feed(hex("00 12 01 01 01")).changed)
         assertTrue(session.feed(hex("00 16 01 00 00")).changed)
         assertTrue(session.feed(hex("00 29 01 00 00")).changed)
+        assertTrue(session.feed(hex("00 0f 01 04 04")).changed)
+        assertTrue(session.feed(hex("00 26 01 02 02")).changed)
         assertTrue(session.feed(hex("00 03 0a 01 02 03 04 00 01 02 03 08 00 18")).changed)
         assertEquals(4, session.groups.size)
     }

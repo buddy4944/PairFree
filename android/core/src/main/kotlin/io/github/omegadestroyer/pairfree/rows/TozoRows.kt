@@ -6,7 +6,9 @@ object TozoRows {
     val data = RowData(
         titles = mapOf(
             "tozo_boot_up_anc" to "tozo_boot_up_anc",
+            "tozo_custom_anc_level" to "tozo_custom_anc_level",
             "tozo_ldac" to "tozo_ldac",
+            "tozo_lr_balance" to "tozo_lr_balance",
             "tozo_touch_left_double" to "tozo_touch_left_double",
             "tozo_touch_left_hold" to "tozo_touch_left_hold",
             "tozo_touch_left_single" to "tozo_touch_left_single",
@@ -40,6 +42,6 @@ object TozoRows {
         optionPrefixes = mapOf(
             "tozo_touch_" to "tozo_touch_",
         ),
-        harmless = setOf("tozo_boot_up_anc", "tozo_wear_detection"),
+        harmless = setOf("tozo_boot_up_anc", "tozo_custom_anc_level", "tozo_lr_balance", "tozo_wear_detection"),
     )
 }

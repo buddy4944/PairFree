@@ -12,6 +12,8 @@
     "tozo_wear_detection": "In-ear detection",
     "tozo_ldac": "LDAC",
     "tozo_boot_up_anc": "Remember ANC mode on boot",
+    "tozo_custom_anc_level": "Custom ANC level",
+    "tozo_lr_balance": "Volume balance",
     "tozo_touch_left_single": "Single-click",
     "tozo_touch_left_double": "Double-click",
     "tozo_touch_left_triple": "Triple-click",
@@ -35,6 +37,8 @@
     "tozo_wear_detection": "tozo_wear_detection",
     "tozo_ldac": "tozo_ldac",
     "tozo_boot_up_anc": "tozo_boot_up_anc",
+    "tozo_custom_anc_level": "tozo_custom_anc_level",
+    "tozo_lr_balance": "tozo_lr_balance",
     "tozo_touch_left_single": "tozo_touch_left_single",
     "tozo_touch_left_double": "tozo_touch_left_double",
     "tozo_touch_left_triple": "tozo_touch_left_triple",
@@ -103,7 +107,9 @@
     "actions": {},
     "harmless": [
       "tozo_wear_detection",
-      "tozo_boot_up_anc"
+      "tozo_boot_up_anc",
+      "tozo_custom_anc_level",
+      "tozo_lr_balance"
     ]
   }
 }

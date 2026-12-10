@@ -23,6 +23,8 @@ public class TozoSession(public val model: TozoModel?) : SessionTalk<ByteArray>(
     private var wearDetection: Boolean? = null
     private var ldac: Boolean? = null
     private var bootUpAnc: Boolean? = null
+    private var customAncLevel: Int? = null
+    private var lrBalance: Int? = null
     private var touchConfig: ByteArray? = null
 
     override val state: EarbudState get() = stateSnapshot
@@ -32,9 +34,11 @@ public class TozoSession(public val model: TozoModel?) : SessionTalk<ByteArray>(
             val deviceSettings = listOfNotNull(
                 wearDetection?.let { Setting.Toggle("tozo_wear_detection", it) },
                 bootUpAnc?.let { Setting.Toggle("tozo_boot_up_anc", it) },
+                customAncLevel?.let { Setting.Level("tozo_custom_anc_level", it, 1, 10) },
             )
             val audioSettings = listOfNotNull(
                 ldac?.let { Setting.Toggle("tozo_ldac", it) },
+                lrBalance?.let { Setting.Level("tozo_lr_balance", it, 0, 11) },
             )
             val cfg = touchConfig
             val leftTouch = if (cfg != null && cfg.size >= 10) touchRows(cfg, 0, LEFT_TOUCH_KEYS) else emptyList()
@@ -62,12 +66,14 @@ public class TozoSession(public val model: TozoModel?) : SessionTalk<ByteArray>(
         0x0006, // GET_DSP_GAMING_MODE_ONOFF
         0x0007, // GET_DSP_REDUCE_WIND_NOISE_ONOFF
         0x0008, // GET_DSP_LEISURE_MODE_ONOFF
+        0x000F, // GET_DSP_CUSTOM_ANC_LEVEL
         0x0011, // GET_DSP_ADAPTIVE_MODE_ONOFF
         0x0012, // GET_DSP_BOOT_UP_ANC_MODE
         0x0013, // GET_SOUND_EFFECT_MODE
         0x0016, // GET_WEAR_DETECTION_STATUS
         0x0018, // GET_DSP_SENIOR_EQ_GAIN
         0x0025, // GET_1_TO_2_ONOFF
+        0x0026, // GET_LR_SOUND_BALANCE
         0x0029, // GET_LDAC_ONOFF
         0x0030, // GET_DEVICE_ANC_MODE
         0x0031, // GET_DEVICE_CONN_STATUS
@@ -80,12 +86,14 @@ public class TozoSession(public val model: TozoModel?) : SessionTalk<ByteArray>(
         0x1006, // SET_DSP_GAMING_MODE_ONOFF
         0x1007, // SET_DSP_REDUCE_WIND_NOISE_ONOFF
         0x1008, // SET_DSP_LEISURE_MODE_ONOFF
+        0x100F, // SET_DSP_CUSTOM_ANC_LEVEL
         0x1011, // SET_DSP_ADAPTIVE_MODE_ONOFF
         0x1012, // SET_DSP_BOOT_UP_ANC_MODE
         0x1013, // SET_SOUND_EFFECT_MODE
         0x1016, // SET_WEAR_DETECTION_STATUS
         0x1018, // SET_DSP_SENIOR_EQ_GAIN
         0x1025, // SET_1_TO_2_ONOFF
+        0x1026, // SET_LR_SOUND_BALANCE
         0x1029, // SET_LDAC_ONOFF
     )
 
@@ -136,9 +144,11 @@ public class TozoSession(public val model: TozoModel?) : SessionTalk<ByteArray>(
         frame(0x00, 0x03), // Button / touch config
         frame(0x00, 0x30), // ANC mode
         frame(0x00, 0x06), // Gaming mode
+        frame(0x00, 0x0F), // Custom ANC level
         frame(0x00, 0x12), // Boot-up ANC mode
         frame(0x00, 0x16), // Wear detection
         frame(0x00, 0x25), // Multipoint (1-to-2)
+        frame(0x00, 0x26), // L/R sound balance
         frame(0x00, 0x29), // LDAC
     )
 
@@ -201,6 +211,19 @@ public class TozoSession(public val model: TozoModel?) : SessionTalk<ByteArray>(
             }
             touchConfig = cfg
             listOf(frame(0x10, 0x03, *IntArray(10) { cfg[it].toInt() and 0xFF }))
+        }
+        is SettingChange.Level -> when (change.key) {
+            "tozo_custom_anc_level" -> {
+                val level = change.value.coerceIn(1, 10)
+                customAncLevel = level
+                listOf(frame(0x10, 0x0F, level * 2))
+            }
+            "tozo_lr_balance" -> {
+                val balance = change.value.coerceIn(0, 11)
+                lrBalance = balance
+                listOf(frame(0x10, 0x26, balance))
+            }
+            else -> null
         }
         else -> null
     }
@@ -272,6 +295,20 @@ public class TozoSession(public val model: TozoModel?) : SessionTalk<ByteArray>(
                 val raw = payload[0].toInt() and 0xFF
                 if (raw != 0xFF) {
                     ldac = (raw == 1)
+                    changed = true
+                }
+            }
+            0x000F, 0x2019 -> if (payload.isNotEmpty()) {
+                val raw = payload[0].toInt() and 0xFF
+                if (raw != 0xFF) {
+                    customAncLevel = (raw / 2).coerceIn(1, 10)
+                    changed = true
+                }
+            }
+            0x0026, 0x201D -> if (payload.isNotEmpty()) {
+                val raw = payload[0].toInt() and 0xFF
+                if (raw in 0..11) {
+                    lrBalance = raw
                     changed = true
                 }
             }
