@@ -34,9 +34,10 @@ import io.github.omegadestroyer.pairfree.protocol.sony.SonyWire
 import io.github.omegadestroyer.pairfree.protocol.skullcandy.SkullcandyModels
 import io.github.omegadestroyer.pairfree.protocol.skullcandy.SkullcandyServices
 import io.github.omegadestroyer.pairfree.protocol.soundcore.SoundcoreModels
+import io.github.omegadestroyer.pairfree.protocol.tozo.TozoModels
 
 /** The brands PairFree controls. */
-public enum class Maker { SOUNDPEATS, SOUNDCORE, SAMSUNG, SONY, BOSE, JBL, APPLE, NOTHING, PIXEL, QCY, ONEMORE, EARFUN, CAMBRIDGE, ONEPLUS, SENNHEISER, JABRA, SKULLCANDY, HUAWEI, BASEUS, DELL, FAIRBUDS, MOONDROP }
+public enum class Maker { SOUNDPEATS, SOUNDCORE, SAMSUNG, SONY, BOSE, JBL, APPLE, NOTHING, PIXEL, QCY, ONEMORE, EARFUN, CAMBRIDGE, ONEPLUS, SENNHEISER, JABRA, SKULLCANDY, HUAWEI, BASEUS, DELL, FAIRBUDS, MOONDROP, TOZO }
 
 /**
  * Which brand a paired device is, from what Android keeps for it: its Bluetooth name and the services it lists
@@ -94,7 +95,7 @@ public object Identify {
             // The standard serial service, and Airoha's and JieLi's, which other brands' earbuds offer too.
             // Skullcandy's own serial services: the AT one its Airoha earbuds list and Bragi's RPC one (docs/skullcandy/PROTOCOL.md section 9).
             Maker.SKULLCANDY -> SkullcandyServices.AT.lowercase() in list || SkullcandyServices.RPC.lowercase() in list
-            Maker.SOUNDPEATS, Maker.JBL, Maker.QCY, Maker.ONEMORE, Maker.EARFUN, Maker.CAMBRIDGE, Maker.JABRA, Maker.HUAWEI, Maker.BASEUS, Maker.DELL, Maker.FAIRBUDS, Maker.MOONDROP -> false
+            Maker.SOUNDPEATS, Maker.JBL, Maker.QCY, Maker.ONEMORE, Maker.EARFUN, Maker.CAMBRIDGE, Maker.JABRA, Maker.HUAWEI, Maker.BASEUS, Maker.DELL, Maker.FAIRBUDS, Maker.MOONDROP, Maker.TOZO -> false
         }
     }
 
@@ -120,6 +121,7 @@ public object Identify {
         Maker.SENNHEISER -> SennheiserModels.fromName(name) != null || Gaia2Models.fromName(name) != null || NautilusModels.fromName(name) != null
         // Galaxy Buds names hold "Galaxy"; Bose's "Bose"; the Beats that speak B2P are known by name.
         Maker.APPLE -> AppleModels.b2p(name) != null || AppleModels.bcd(name) != null
+        Maker.TOZO -> TozoModels.fromName(name) != null
         Maker.SAMSUNG, Maker.BOSE -> false
     }
 

@@ -1,0 +1,3598 @@
+{
+  "_about": "Curated TOZO table generated from data/tozo/research/models.json and docs/tozo/PROTOCOL.md.",
+  "wire": {
+    "control_service": "00004d45-0000-1000-8000-00805f9b34fb",
+    "write_uuid": "0000b611-0000-1000-8000-00805f9b34fb",
+    "notify_uuid": "0000b612-0000-1000-8000-00805f9b34fb",
+    "ota_service": "00007033-0000-1000-8000-00805f9b34fb",
+    "cmd_read": 0,
+    "cmd_write": 16,
+    "cmd_notify": 32
+  },
+  "features": {
+    "eq": 1,
+    "anc": 2,
+    "touch": 4,
+    "game": 8,
+    "wear": 16,
+    "multipoint": 32,
+    "ldac": 64,
+    "find_device": 128
+  },
+  "commands": [
+    {
+      "id": "fw_version",
+      "feature": 0,
+      "command": 1,
+      "set": null,
+      "notification": null
+    },
+    {
+      "id": "battery",
+      "feature": 0,
+      "command": 2,
+      "set": null,
+      "notification": 8206
+    },
+    {
+      "id": "button_config",
+      "feature": "touch",
+      "command": 3,
+      "set": 4099,
+      "notification": null
+    },
+    {
+      "id": "anc_onoff",
+      "feature": "anc",
+      "command": 4,
+      "set": 4100,
+      "notification": 8209
+    },
+    {
+      "id": "ht_onoff",
+      "feature": "anc",
+      "command": 5,
+      "set": 4101,
+      "notification": 8208
+    },
+    {
+      "id": "gaming_mode",
+      "feature": "game",
+      "command": 6,
+      "set": 4102,
+      "notification": 8207
+    },
+    {
+      "id": "wind_noise",
+      "feature": "anc",
+      "command": 7,
+      "set": 4103,
+      "notification": 8211
+    },
+    {
+      "id": "leisure_mode",
+      "feature": "anc",
+      "command": 8,
+      "set": 4104,
+      "notification": 8212
+    },
+    {
+      "id": "eq_10_band",
+      "feature": "eq",
+      "command": 11,
+      "set": 4107,
+      "notification": 8210
+    },
+    {
+      "id": "adaptive_anc",
+      "feature": "anc",
+      "command": 17,
+      "set": 4113,
+      "notification": 8213
+    },
+    {
+      "id": "boot_up_anc",
+      "feature": "anc",
+      "command": 18,
+      "set": 4114,
+      "notification": null
+    },
+    {
+      "id": "sound_effect",
+      "feature": "eq",
+      "command": 19,
+      "set": 4115,
+      "notification": 8215
+    },
+    {
+      "id": "wear_detection",
+      "feature": "wear",
+      "command": 22,
+      "set": 4118,
+      "notification": 8222
+    },
+    {
+      "id": "senior_eq",
+      "feature": "eq",
+      "command": 24,
+      "set": 4120,
+      "notification": null
+    },
+    {
+      "id": "multipoint",
+      "feature": "multipoint",
+      "command": 37,
+      "set": 4133,
+      "notification": 8220
+    },
+    {
+      "id": "ldac",
+      "feature": "ldac",
+      "command": 41,
+      "set": 4137,
+      "notification": 8224
+    },
+    {
+      "id": "anc_mode",
+      "feature": "anc",
+      "command": 48,
+      "set": null,
+      "notification": 8240
+    },
+    {
+      "id": "conn_status",
+      "feature": 0,
+      "command": 49,
+      "set": null,
+      "notification": 8205
+    }
+  ],
+  "models": [
+    {
+      "name": "TOZO AU2287 T10",
+      "bluetooth_names": [
+        "TOZO AU2287 T10"
+      ],
+      "product_ids": [
+        "87"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "BES (Bestechnic)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO AU2318 T6",
+      "bluetooth_names": [
+        "TOZO AU2318 T6"
+      ],
+      "product_ids": [
+        "86"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "BES (Bestechnic)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO AeroSound2",
+      "bluetooth_names": [
+        "TOZO AeroSound2"
+      ],
+      "product_ids": [
+        "C20D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "BES (Bestechnic)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO AeroSound2 HR",
+      "bluetooth_names": [
+        "TOZO AeroSound2 HR"
+      ],
+      "product_ids": [
+        "CC0D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "BES (Bestechnic)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "remember_anc",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO NC3",
+      "bluetooth_names": [
+        "TOZO NC3"
+      ],
+      "product_ids": [
+        "AC"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "BES (Bestechnic)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO HR",
+      "bluetooth_names": [
+        "TOZO HR"
+      ],
+      "product_ids": [
+        "CB0D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "BES (Bestechnic)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "remember_anc",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 1A0E",
+      "bluetooth_names": [
+        "TOZO 1A0E"
+      ],
+      "product_ids": [
+        "1A0E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "BES (Bestechnic)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "remember_anc",
+        "game_mode",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO QuietFit",
+      "bluetooth_names": [
+        "TOZO QuietFit"
+      ],
+      "product_ids": [
+        "DE0D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "BES (Bestechnic)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "remember_anc",
+        "game_mode",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T6",
+      "bluetooth_names": [
+        "TOZO T6"
+      ],
+      "product_ids": [
+        "75"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "BES (Bestechnic)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO AeroSound4 (100E)",
+      "bluetooth_names": [
+        "TOZO AeroSound4 (100E)"
+      ],
+      "product_ids": [
+        "100E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "BES (Bestechnic)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "remember_anc",
+        "game_mode",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO AeroSound",
+      "bluetooth_names": [
+        "TOZO AeroSound"
+      ],
+      "product_ids": [
+        "BF0D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "BES (Bestechnic)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO AeroSound HR",
+      "bluetooth_names": [
+        "TOZO AeroSound HR"
+      ],
+      "product_ids": [
+        "CE0D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "BES (Bestechnic)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "remember_anc",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO NC9",
+      "bluetooth_names": [
+        "TOZO NC9"
+      ],
+      "product_ids": [
+        "B1"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "BES (Bestechnic)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO HR",
+      "bluetooth_names": [
+        "TOZO HR"
+      ],
+      "product_ids": [
+        "CD0D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "BES (Bestechnic)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "remember_anc",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO H20",
+      "bluetooth_names": [
+        "TOZO H20"
+      ],
+      "product_ids": [
+        "030E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "headphones",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "remember_anc",
+        "game_mode",
+        "multipoint",
+        "water_drain",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO HT3",
+      "bluetooth_names": [
+        "TOZO HT3"
+      ],
+      "product_ids": [
+        "DD0D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "headphones",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "remember_anc",
+        "game_mode",
+        "water_drain",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO HT3V2",
+      "bluetooth_names": [
+        "TOZO HT3V2"
+      ],
+      "product_ids": [
+        "120E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "headphones",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "remember_anc",
+        "game_mode",
+        "water_drain",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO AnybudsFits",
+      "bluetooth_names": [
+        "TOZO AnybudsFits"
+      ],
+      "product_ids": [
+        "83"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 020E",
+      "bluetooth_names": [
+        "TOZO 020E"
+      ],
+      "product_ids": [
+        "020E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 040E",
+      "bluetooth_names": [
+        "TOZO 040E"
+      ],
+      "product_ids": [
+        "040E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T10",
+      "bluetooth_names": [
+        "TOZO T10"
+      ],
+      "product_ids": [
+        "7C"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO DC0D",
+      "bluetooth_names": [
+        "TOZO DC0D"
+      ],
+      "product_ids": [
+        "DC0D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO D80D",
+      "bluetooth_names": [
+        "TOZO D80D"
+      ],
+      "product_ids": [
+        "D80D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T6",
+      "bluetooth_names": [
+        "TOZO T6"
+      ],
+      "product_ids": [
+        "7B"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO DB0D",
+      "bluetooth_names": [
+        "TOZO DB0D"
+      ],
+      "product_ids": [
+        "DB0D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO D70D",
+      "bluetooth_names": [
+        "TOZO D70D"
+      ],
+      "product_ids": [
+        "D70D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO AgileNovaB0",
+      "bluetooth_names": [
+        "TOZO AgileNovaB0"
+      ],
+      "product_ids": [
+        "B0"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO AgileSoloAE",
+      "bluetooth_names": [
+        "TOZO AgileSoloAE"
+      ],
+      "product_ids": [
+        "AE"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO E1AD",
+      "bluetooth_names": [
+        "TOZO E1AD"
+      ],
+      "product_ids": [
+        "AD"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO E2AF",
+      "bluetooth_names": [
+        "TOZO E2AF"
+      ],
+      "product_ids": [
+        "AF"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO OpenEarRing",
+      "bluetooth_names": [
+        "TOZO OpenEarRing"
+      ],
+      "product_ids": [
+        "B3"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO OpenEarRing HR",
+      "bluetooth_names": [
+        "TOZO OpenEarRing HR"
+      ],
+      "product_ids": [
+        "CF0D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO OpenEarRing HR V10",
+      "bluetooth_names": [
+        "TOZO OpenEarRing HR V10"
+      ],
+      "product_ids": [
+        "DF0D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO OpenRhyme",
+      "bluetooth_names": [
+        "TOZO OpenRhyme"
+      ],
+      "product_ids": [
+        "C70D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO OpenRhymeTest",
+      "bluetooth_names": [
+        "TOZO OpenRhymeTest"
+      ],
+      "product_ids": [
+        "C7"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO OpenRhyme HR",
+      "bluetooth_names": [
+        "TOZO OpenRhyme HR"
+      ],
+      "product_ids": [
+        "D00D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO OpenRhyme HR V10",
+      "bluetooth_names": [
+        "TOZO OpenRhyme HR V10"
+      ],
+      "product_ids": [
+        "000E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO H10",
+      "bluetooth_names": [
+        "TOZO H10"
+      ],
+      "product_ids": [
+        "A0"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "headphones",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "water_drain"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO H100BD",
+      "bluetooth_names": [
+        "TOZO H100BD"
+      ],
+      "product_ids": [
+        "BD0D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "headphones",
+      "features": [
+        "eq",
+        "find_device",
+        "water_drain"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO HA1B2",
+      "bluetooth_names": [
+        "TOZO HA1B2"
+      ],
+      "product_ids": [
+        "B2"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "headphones",
+      "features": [
+        "eq",
+        "find_device",
+        "water_drain"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO HT2",
+      "bluetooth_names": [
+        "TOZO HT2"
+      ],
+      "product_ids": [
+        "99"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "headphones",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "water_drain"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO PE1B60D",
+      "bluetooth_names": [
+        "TOZO PE1B60D"
+      ],
+      "product_ids": [
+        "B60D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "speaker",
+      "features": [
+        "eq",
+        "find_device",
+        "water_drain"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO PE1",
+      "bluetooth_names": [
+        "TOZO PE1"
+      ],
+      "product_ids": [
+        "B6"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "speaker",
+      "features": [
+        "eq",
+        "find_device",
+        "water_drain"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO SoundGo",
+      "bluetooth_names": [
+        "TOZO SoundGo"
+      ],
+      "product_ids": [
+        "C60D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "speaker",
+      "features": [
+        "eq",
+        "find_device",
+        "water_drain"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO AeroSound4",
+      "bluetooth_names": [
+        "TOZO AeroSound4"
+      ],
+      "product_ids": [
+        "0E0E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "remember_anc",
+        "game_mode",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO AeroSound3",
+      "bluetooth_names": [
+        "TOZO AeroSound3"
+      ],
+      "product_ids": [
+        "CA0D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "remember_anc",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO CrystalPods",
+      "bluetooth_names": [
+        "TOZO CrystalPods"
+      ],
+      "product_ids": [
+        "C90D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "remember_anc",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO CrystalPods 2",
+      "bluetooth_names": [
+        "TOZO CrystalPods 2"
+      ],
+      "product_ids": [
+        "D10D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "remember_anc",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO OpenEgo",
+      "bluetooth_names": [
+        "TOZO OpenEgo"
+      ],
+      "product_ids": [
+        "9B"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO PM1",
+      "bluetooth_names": [
+        "TOZO PM1"
+      ],
+      "product_ids": [
+        "D20D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "speaker",
+      "features": [
+        "eq",
+        "find_device",
+        "water_drain"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO PM1V2",
+      "bluetooth_names": [
+        "TOZO PM1V2"
+      ],
+      "product_ids": [
+        "DA0D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "speaker",
+      "features": [
+        "eq",
+        "find_device",
+        "water_drain"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO OpenEgo",
+      "bluetooth_names": [
+        "TOZO OpenEgo"
+      ],
+      "product_ids": [
+        "C50D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO ColorPods",
+      "bluetooth_names": [
+        "TOZO ColorPods"
+      ],
+      "product_ids": [
+        "B40D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "remember_anc",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO ColorPodsBox",
+      "bluetooth_names": [
+        "TOZO ColorPodsBox"
+      ],
+      "product_ids": [
+        "B409"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "case",
+      "features": [
+        "eq",
+        "anc",
+        "remember_anc",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO EvoScreen",
+      "bluetooth_names": [
+        "TOZO EvoScreen"
+      ],
+      "product_ids": [
+        "C80D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "remember_anc",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO EvoScreenBox",
+      "bluetooth_names": [
+        "TOZO EvoScreenBox"
+      ],
+      "product_ids": [
+        "C809"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "case",
+      "features": [
+        "eq",
+        "anc",
+        "remember_anc",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 010E",
+      "bluetooth_names": [
+        "TOZO 010E"
+      ],
+      "product_ids": [
+        "010E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JieLi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T9",
+      "bluetooth_names": [
+        "TOZO T9"
+      ],
+      "product_ids": [
+        "72"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JuXin",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO BE0D",
+      "bluetooth_names": [
+        "TOZO BE0D"
+      ],
+      "product_ids": [
+        "BE0D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JuXin",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 050E",
+      "bluetooth_names": [
+        "TOZO 050E"
+      ],
+      "product_ids": [
+        "050E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JuXin",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 0B0E",
+      "bluetooth_names": [
+        "TOZO 0B0E"
+      ],
+      "product_ids": [
+        "0B0E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JuXin",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 090E",
+      "bluetooth_names": [
+        "TOZO 090E"
+      ],
+      "product_ids": [
+        "090E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JuXin",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 080E",
+      "bluetooth_names": [
+        "TOZO 080E"
+      ],
+      "product_ids": [
+        "080E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JuXin",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 070E",
+      "bluetooth_names": [
+        "TOZO 070E"
+      ],
+      "product_ids": [
+        "070E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JuXin",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 060E",
+      "bluetooth_names": [
+        "TOZO 060E"
+      ],
+      "product_ids": [
+        "060E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JuXin",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 52",
+      "bluetooth_names": [
+        "TOZO 52"
+      ],
+      "product_ids": [
+        "52"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JuXin",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO OpenReal",
+      "bluetooth_names": [
+        "TOZO OpenReal"
+      ],
+      "product_ids": [
+        "88"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JuXin",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "water_drain"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO OpenRealOTA",
+      "bluetooth_names": [
+        "TOZO OpenRealOTA"
+      ],
+      "product_ids": [
+        "92"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JuXin",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "water_drain"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T20",
+      "bluetooth_names": [
+        "TOZO T20"
+      ],
+      "product_ids": [
+        "BB0D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JuXin",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T10",
+      "bluetooth_names": [
+        "TOZO T10"
+      ],
+      "product_ids": [
+        "BA0D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JuXin",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T10S",
+      "bluetooth_names": [
+        "TOZO T10S"
+      ],
+      "product_ids": [
+        "C40D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JuXin",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T6",
+      "bluetooth_names": [
+        "TOZO T6"
+      ],
+      "product_ids": [
+        "B90D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JuXin",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T6S",
+      "bluetooth_names": [
+        "TOZO T6S"
+      ],
+      "product_ids": [
+        "C30D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JuXin",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO PA2",
+      "bluetooth_names": [
+        "TOZO PA2"
+      ],
+      "product_ids": [
+        "81"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JuXin",
+      "kind": "speaker",
+      "features": [
+        "eq",
+        "find_device",
+        "water_drain"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 61",
+      "bluetooth_names": [
+        "TOZO 61"
+      ],
+      "product_ids": [
+        "61"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JuXin",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 55",
+      "bluetooth_names": [
+        "TOZO 55"
+      ],
+      "product_ids": [
+        "55"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JuXin",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 62",
+      "bluetooth_names": [
+        "TOZO 62"
+      ],
+      "product_ids": [
+        "62"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JuXin",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO AgileDots2 (B70D)",
+      "bluetooth_names": [
+        "TOZO AgileDots2 (B70D)"
+      ],
+      "product_ids": [
+        "B70D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JuXin",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO AgileDots (66)",
+      "bluetooth_names": [
+        "TOZO AgileDots (66)"
+      ],
+      "product_ids": [
+        "66"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "JuXin",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO NC7",
+      "bluetooth_names": [
+        "TOZO NC7"
+      ],
+      "product_ids": [
+        "8C"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO NC7Pro",
+      "bluetooth_names": [
+        "TOZO NC7Pro"
+      ],
+      "product_ids": [
+        "8F"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO NC7Pro (A9)",
+      "bluetooth_names": [
+        "TOZO NC7Pro (A9)"
+      ],
+      "product_ids": [
+        "A9"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO A8",
+      "bluetooth_names": [
+        "TOZO A8"
+      ],
+      "product_ids": [
+        "A8"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO NC9",
+      "bluetooth_names": [
+        "TOZO NC9"
+      ],
+      "product_ids": [
+        "8D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO NC9Plus",
+      "bluetooth_names": [
+        "TOZO NC9Plus"
+      ],
+      "product_ids": [
+        "8E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO NC9Pro",
+      "bluetooth_names": [
+        "TOZO NC9Pro"
+      ],
+      "product_ids": [
+        "90"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO AU2312 T6",
+      "bluetooth_names": [
+        "TOZO AU2312 T6"
+      ],
+      "product_ids": [
+        "84"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO AU2319 T10",
+      "bluetooth_names": [
+        "TOZO AU2319 T10"
+      ],
+      "product_ids": [
+        "85"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO NC9",
+      "bluetooth_names": [
+        "TOZO NC9"
+      ],
+      "product_ids": [
+        "22"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO NC9Pro",
+      "bluetooth_names": [
+        "TOZO NC9Pro"
+      ],
+      "product_ids": [
+        "23"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO CrystalBuds (0A0E)",
+      "bluetooth_names": [
+        "TOZO CrystalBuds (0A0E)"
+      ],
+      "product_ids": [
+        "0A0E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO HT1",
+      "bluetooth_names": [
+        "TOZO HT1"
+      ],
+      "product_ids": [
+        "70"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "headphones",
+      "features": [
+        "eq",
+        "find_device",
+        "water_drain"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T10",
+      "bluetooth_names": [
+        "TOZO T10"
+      ],
+      "product_ids": [
+        "41"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T10A6",
+      "bluetooth_names": [
+        "TOZO T10A6"
+      ],
+      "product_ids": [
+        "A6"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T10S",
+      "bluetooth_names": [
+        "TOZO T10S"
+      ],
+      "product_ids": [
+        "40"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T10S98",
+      "bluetooth_names": [
+        "TOZO T10S98"
+      ],
+      "product_ids": [
+        "98"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T10U",
+      "bluetooth_names": [
+        "TOZO T10U"
+      ],
+      "product_ids": [
+        "67"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T10U8A",
+      "bluetooth_names": [
+        "TOZO T10U8A"
+      ],
+      "product_ids": [
+        "8A"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T12U",
+      "bluetooth_names": [
+        "TOZO T12U"
+      ],
+      "product_ids": [
+        "74"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T18",
+      "bluetooth_names": [
+        "TOZO T18"
+      ],
+      "product_ids": [
+        "37"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T18B",
+      "bluetooth_names": [
+        "TOZO T18B"
+      ],
+      "product_ids": [
+        "69"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T18S",
+      "bluetooth_names": [
+        "TOZO T18S"
+      ],
+      "product_ids": [
+        "38"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T6",
+      "bluetooth_names": [
+        "TOZO T6"
+      ],
+      "product_ids": [
+        "31"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T6A5",
+      "bluetooth_names": [
+        "TOZO T6A5"
+      ],
+      "product_ids": [
+        "A5"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T6S",
+      "bluetooth_names": [
+        "TOZO T6S"
+      ],
+      "product_ids": [
+        "39"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T6S97",
+      "bluetooth_names": [
+        "TOZO T6S97"
+      ],
+      "product_ids": [
+        "97"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO Temp",
+      "bluetooth_names": [
+        "TOZO Temp"
+      ],
+      "product_ids": [
+        "58"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T6U",
+      "bluetooth_names": [
+        "TOZO T6U"
+      ],
+      "product_ids": [
+        "63"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T6U89",
+      "bluetooth_names": [
+        "TOZO T6U89"
+      ],
+      "product_ids": [
+        "89"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO NC7Pro",
+      "bluetooth_names": [
+        "TOZO NC7Pro"
+      ],
+      "product_ids": [
+        "14"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 11",
+      "bluetooth_names": [
+        "TOZO 11"
+      ],
+      "product_ids": [
+        "11"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO NC9Plus",
+      "bluetooth_names": [
+        "TOZO NC9Plus"
+      ],
+      "product_ids": [
+        "13"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO NC9Pro",
+      "bluetooth_names": [
+        "TOZO NC9Pro"
+      ],
+      "product_ids": [
+        "15"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO NC9ProMax",
+      "bluetooth_names": [
+        "TOZO NC9ProMax"
+      ],
+      "product_ids": [
+        "16"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 12",
+      "bluetooth_names": [
+        "TOZO 12"
+      ],
+      "product_ids": [
+        "12"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO E20",
+      "bluetooth_names": [
+        "TOZO E20"
+      ],
+      "product_ids": [
+        "9F"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO E21",
+      "bluetooth_names": [
+        "TOZO E21"
+      ],
+      "product_ids": [
+        "A1"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T20",
+      "bluetooth_names": [
+        "TOZO T20"
+      ],
+      "product_ids": [
+        "94"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T21",
+      "bluetooth_names": [
+        "TOZO T21"
+      ],
+      "product_ids": [
+        "AB"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO TonalFits",
+      "bluetooth_names": [
+        "TOZO TonalFits"
+      ],
+      "product_ids": [
+        "9A"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO TonalPods",
+      "bluetooth_names": [
+        "TOZO TonalPods"
+      ],
+      "product_ids": [
+        "9E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO Z6",
+      "bluetooth_names": [
+        "TOZO Z6"
+      ],
+      "product_ids": [
+        "A2"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO X2",
+      "bluetooth_names": [
+        "TOZO X2"
+      ],
+      "product_ids": [
+        "9C"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "remember_anc",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 01",
+      "bluetooth_names": [
+        "TOZO 01"
+      ],
+      "product_ids": [
+        "01"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 21",
+      "bluetooth_names": [
+        "TOZO 21"
+      ],
+      "product_ids": [
+        "21"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T10",
+      "bluetooth_names": [
+        "TOZO T10"
+      ],
+      "product_ids": [
+        "49"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T10UAI",
+      "bluetooth_names": [
+        "TOZO T10UAI"
+      ],
+      "product_ids": [
+        "6D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T12",
+      "bluetooth_names": [
+        "TOZO T12"
+      ],
+      "product_ids": [
+        "50"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T12SAA",
+      "bluetooth_names": [
+        "TOZO T12SAA"
+      ],
+      "product_ids": [
+        "AA"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T12UAI",
+      "bluetooth_names": [
+        "TOZO T12UAI"
+      ],
+      "product_ids": [
+        "7D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T12miniUAI",
+      "bluetooth_names": [
+        "TOZO T12miniUAI"
+      ],
+      "product_ids": [
+        "76"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T6",
+      "bluetooth_names": [
+        "TOZO T6"
+      ],
+      "product_ids": [
+        "44"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T6U",
+      "bluetooth_names": [
+        "TOZO T6U"
+      ],
+      "product_ids": [
+        "64"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T6UAI",
+      "bluetooth_names": [
+        "TOZO T6UAI"
+      ],
+      "product_ids": [
+        "77"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO NC2Pro (03)",
+      "bluetooth_names": [
+        "TOZO NC2Pro (03)"
+      ],
+      "product_ids": [
+        "03"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 02",
+      "bluetooth_names": [
+        "TOZO 02"
+      ],
+      "product_ids": [
+        "02"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 07",
+      "bluetooth_names": [
+        "TOZO 07"
+      ],
+      "product_ids": [
+        "07"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO Pro (73)",
+      "bluetooth_names": [
+        "TOZO Pro (73)"
+      ],
+      "product_ids": [
+        "73"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 05",
+      "bluetooth_names": [
+        "TOZO 05"
+      ],
+      "product_ids": [
+        "05"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 06",
+      "bluetooth_names": [
+        "TOZO 06"
+      ],
+      "product_ids": [
+        "06"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T12",
+      "bluetooth_names": [
+        "TOZO T12"
+      ],
+      "product_ids": [
+        "47"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO TonalPods",
+      "bluetooth_names": [
+        "TOZO TonalPods"
+      ],
+      "product_ids": [
+        "71"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO X1",
+      "bluetooth_names": [
+        "TOZO X1"
+      ],
+      "product_ids": [
+        "45"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (Luoda)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "eartune"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 95",
+      "bluetooth_names": [
+        "TOZO 95"
+      ],
+      "product_ids": [
+        "95"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Realtek",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO Openbuds",
+      "bluetooth_names": [
+        "TOZO Openbuds"
+      ],
+      "product_ids": [
+        "8B"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Realtek",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO OpenWear",
+      "bluetooth_names": [
+        "TOZO OpenWear"
+      ],
+      "product_ids": [
+        "B80D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Realtek",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO HiFi",
+      "bluetooth_names": [
+        "TOZO HiFi"
+      ],
+      "product_ids": [
+        "96"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Unknown (TD)",
+      "kind": "speaker",
+      "features": [
+        "eq",
+        "find_device",
+        "water_drain"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO PA1",
+      "bluetooth_names": [
+        "TOZO PA1"
+      ],
+      "product_ids": [
+        "6F"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Unknown (TD)",
+      "kind": "speaker",
+      "features": [
+        "eq",
+        "find_device",
+        "water_drain"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 46",
+      "bluetooth_names": [
+        "TOZO 46"
+      ],
+      "product_ids": [
+        "46"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Airoha (TJ)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO NC9",
+      "bluetooth_names": [
+        "TOZO NC9"
+      ],
+      "product_ids": [
+        "6B"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "WuQi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO NC991",
+      "bluetooth_names": [
+        "TOZO NC991"
+      ],
+      "product_ids": [
+        "91"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "WuQi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO NC9Pro",
+      "bluetooth_names": [
+        "TOZO NC9Pro"
+      ],
+      "product_ids": [
+        "93"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "WuQi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO AeroSound6",
+      "bluetooth_names": [
+        "TOZO AeroSound6"
+      ],
+      "product_ids": [
+        "0C0E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "WuQi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "eartune",
+        "remember_anc",
+        "game_mode",
+        "multipoint",
+        "wear_detection",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO AeroSound6Pro",
+      "bluetooth_names": [
+        "TOZO AeroSound6 Pro"
+      ],
+      "product_ids": [
+        "0D0E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "WuQi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "eartune",
+        "remember_anc",
+        "game_mode",
+        "multipoint",
+        "wear_detection",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO AeroSound6Pro (150E)",
+      "bluetooth_names": [
+        "TOZO AeroSound6 Pro"
+      ],
+      "product_ids": [
+        "150E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "WuQi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "eartune",
+        "remember_anc",
+        "game_mode",
+        "multipoint",
+        "wear_detection",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO NC20",
+      "bluetooth_names": [
+        "TOZO NC20"
+      ],
+      "product_ids": [
+        "D40D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "WuQi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "eartune",
+        "remember_anc",
+        "game_mode",
+        "multipoint",
+        "wear_detection",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO NC20Pro",
+      "bluetooth_names": [
+        "TOZO NC20Pro"
+      ],
+      "product_ids": [
+        "D50D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "WuQi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "eartune",
+        "remember_anc",
+        "game_mode",
+        "multipoint",
+        "wear_detection",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO NC20Pro (140E)",
+      "bluetooth_names": [
+        "TOZO NC20Pro (140E)"
+      ],
+      "product_ids": [
+        "140E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "WuQi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "eartune",
+        "remember_anc",
+        "game_mode",
+        "multipoint",
+        "wear_detection",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO NC20Pro (210E)",
+      "bluetooth_names": [
+        "TOZO NC20Pro (210E)"
+      ],
+      "product_ids": [
+        "210E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "WuQi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "eartune",
+        "remember_anc",
+        "game_mode",
+        "multipoint",
+        "wear_detection",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 130E",
+      "bluetooth_names": [
+        "TOZO 130E"
+      ],
+      "product_ids": [
+        "130E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "WuQi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "eartune",
+        "remember_anc",
+        "game_mode",
+        "multipoint",
+        "wear_detection",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 200E",
+      "bluetooth_names": [
+        "TOZO 200E"
+      ],
+      "product_ids": [
+        "200E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "WuQi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "eartune",
+        "remember_anc",
+        "game_mode",
+        "multipoint",
+        "wear_detection",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO OpenX2Pro",
+      "bluetooth_names": [
+        "TOZO OpenX2Pro"
+      ],
+      "product_ids": [
+        "D60D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "WuQi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode",
+        "multipoint",
+        "lr_balance",
+        "head_tracking",
+        "cervical_spine_monitor"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO OpenX2Pro Domestic",
+      "bluetooth_names": [
+        "TOZO OpenX2Pro Domestic"
+      ],
+      "product_ids": [
+        "180E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "WuQi",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "remember_anc",
+        "game_mode",
+        "multipoint",
+        "lr_balance",
+        "head_tracking",
+        "cervical_spine_monitor"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO T10",
+      "bluetooth_names": [
+        "TOZO T10"
+      ],
+      "product_ids": [
+        "65"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Unknown (YX)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 51",
+      "bluetooth_names": [
+        "TOZO 51"
+      ],
+      "product_ids": [
+        "51"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Unknown (YX)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 53",
+      "bluetooth_names": [
+        "TOZO 53"
+      ],
+      "product_ids": [
+        "53"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Unknown (YX)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO GoldenX2Pro",
+      "bluetooth_names": [
+        "TOZO GoldenX2Pro"
+      ],
+      "product_ids": [
+        "D30D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Bluetrum (ZhongKe LanXun)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO GoldenX2ProBox",
+      "bluetooth_names": [
+        "TOZO GoldenX2ProBox"
+      ],
+      "product_ids": [
+        "D309"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Bluetrum (ZhongKe LanXun)",
+      "kind": "case",
+      "features": [
+        "eq",
+        "anc",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO A1",
+      "bluetooth_names": [
+        "TOZO A1"
+      ],
+      "product_ids": [
+        "D90D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Bluetrum (ZhongKe LanXun)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 1B0E",
+      "bluetooth_names": [
+        "TOZO 1B0E"
+      ],
+      "product_ids": [
+        "1B0E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Bluetrum (ZhongKe LanXun)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 1D0E",
+      "bluetooth_names": [
+        "TOZO 1D0E"
+      ],
+      "product_ids": [
+        "1D0E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Bluetrum (ZhongKe LanXun)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 1C0E",
+      "bluetooth_names": [
+        "TOZO 1C0E"
+      ],
+      "product_ids": [
+        "1C0E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Bluetrum (ZhongKe LanXun)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO AnybudsPro",
+      "bluetooth_names": [
+        "TOZO AnybudsPro"
+      ],
+      "product_ids": [
+        "82"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Bluetrum (ZhongKe LanXun)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO E2Pro (170E)",
+      "bluetooth_names": [
+        "TOZO E2Pro (170E)"
+      ],
+      "product_ids": [
+        "170E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Bluetrum (ZhongKe LanXun)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 9D",
+      "bluetooth_names": [
+        "TOZO 9D"
+      ],
+      "product_ids": [
+        "9D"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Bluetrum (ZhongKe LanXun)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO AeroSound6ProBox",
+      "bluetooth_names": [
+        "TOZO AeroSound6ProBox"
+      ],
+      "product_ids": [
+        "0D09"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Bluetrum (ZhongKe LanXun)",
+      "kind": "case",
+      "features": [
+        "eq",
+        "anc",
+        "remember_anc",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO AeroSound6ProBox (1509)",
+      "bluetooth_names": [
+        "TOZO AeroSound6ProBox (1509)"
+      ],
+      "product_ids": [
+        "1509"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Bluetrum (ZhongKe LanXun)",
+      "kind": "case",
+      "features": [
+        "eq",
+        "anc",
+        "eartune",
+        "remember_anc",
+        "game_mode",
+        "wear_detection"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO NC20ProBox",
+      "bluetooth_names": [
+        "TOZO NC20ProBox"
+      ],
+      "product_ids": [
+        "D509"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Bluetrum (ZhongKe LanXun)",
+      "kind": "case",
+      "features": [
+        "eq",
+        "anc",
+        "eartune",
+        "remember_anc",
+        "game_mode"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO NC20ProBox (1409)",
+      "bluetooth_names": [
+        "TOZO NC20ProBox (1409)"
+      ],
+      "product_ids": [
+        "1409"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Bluetrum (ZhongKe LanXun)",
+      "kind": "case",
+      "features": [
+        "eq",
+        "anc",
+        "eartune",
+        "remember_anc",
+        "game_mode",
+        "wear_detection"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO NC20ProBox (2109)",
+      "bluetooth_names": [
+        "TOZO NC20ProBox (2109)"
+      ],
+      "product_ids": [
+        "2109"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Bluetrum (ZhongKe LanXun)",
+      "kind": "case",
+      "features": [
+        "eq",
+        "anc",
+        "eartune",
+        "remember_anc",
+        "game_mode",
+        "multipoint",
+        "wear_detection"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO NC9ProBox (1609)",
+      "bluetooth_names": [
+        "TOZO NC9ProBox (1609)"
+      ],
+      "product_ids": [
+        "1609"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Bluetrum (ZhongKe LanXun)",
+      "kind": "case",
+      "features": [
+        "eq",
+        "anc",
+        "eartune",
+        "remember_anc"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO NC9Pro (160E)",
+      "bluetooth_names": [
+        "TOZO NC9Pro (160E)"
+      ],
+      "product_ids": [
+        "160E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Bluetrum (ZhongKe LanXun)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "eartune",
+        "remember_anc",
+        "game_mode",
+        "multipoint",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 0F0E",
+      "bluetooth_names": [
+        "TOZO 0F0E"
+      ],
+      "product_ids": [
+        "0F0E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Bluetrum (ZhongKe LanXun)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "anc",
+        "remember_anc",
+        "game_mode",
+        "lr_balance"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO OpenX2ProBox",
+      "bluetooth_names": [
+        "TOZO OpenX2ProBox"
+      ],
+      "product_ids": [
+        "D609"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Bluetrum (ZhongKe LanXun)",
+      "kind": "case",
+      "features": [
+        "eq",
+        "game_mode",
+        "head_tracking",
+        "cervical_spine_monitor"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO OpenX2ProBox Domestic",
+      "bluetooth_names": [
+        "TOZO OpenX2ProBox Domestic"
+      ],
+      "product_ids": [
+        "1809"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Bluetrum (ZhongKe LanXun)",
+      "kind": "case",
+      "features": [
+        "eq",
+        "remember_anc",
+        "game_mode",
+        "head_tracking",
+        "cervical_spine_monitor"
+      ],
+      "tested": false
+    },
+    {
+      "name": "TOZO 190E",
+      "bluetooth_names": [
+        "TOZO 190E"
+      ],
+      "product_ids": [
+        "190E"
+      ],
+      "transport": "BLE GATT (tozo-ble-v1)",
+      "chip": "Bluetrum (ZhongKe LanXun)",
+      "kind": "earbuds",
+      "features": [
+        "eq",
+        "find_device",
+        "game_mode",
+        "lr_balance"
+      ],
+      "tested": false
+    }
+  ]
+}

@@ -4070,6 +4070,19 @@
       "status": "open",
       "what": "The Moondrop Pill's device report (issue #108) shows the earbuds answered the equalizer reads (GAIA feature 5), yet PairFree's Sound tab shows no equalizer for it. Not read yet: how the Moondrop session decides to offer the GAIA equalizer (bands, preset names, the Airoha upload) and what the Pill's answers hold. To do: read the Pill's saved report (data/moondrop/reports/PILL_1.6.0.txt) against MoondropSession's equalizer reads and the Moondrop app's equalizer screen, and build it.",
       "reported": "issue #108, 2026-12-05 and 2026-12-09"
+    },
+    {
+      "id": "tozo-brand-build",
+      "brand": "tozo",
+      "models": [
+        "All TOZO products"
+      ],
+      "status": "open",
+      "what": "TOZO is scaffolded (tools/new_brand.py): the session, the brand and the data are to be written from docs/tozo/ (docs/ADDING_A_VENDOR.md).",
+      "reported": "research pull request",
+      "needs": "The integration itself; no user input.",
+      "read": [],
+      "evidence": []
     }
   ]
 }

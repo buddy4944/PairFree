@@ -154,7 +154,8 @@ comes from the brands' own apps, other open-source projects and the reports of p
 | [Dell Audio](docs/devices/dell.md) | 9 | EB525 |
 | [Fairphone](docs/devices/fairbuds.md) | 5 | — |
 | [Moondrop](docs/devices/moondrop.md) | 80 | — |
-| **Total: 22 brands** | **1139** | **44 tried** |
+| [TOZO](docs/devices/tozo.md) | 186 | — |
+| **Total: 23 brands** | **1325** | **44 tried** |
 <!-- devices-summary:end -->
 
 ## Coming next
@@ -254,7 +255,7 @@ be read promptly and anything that is your protected material will be removed. A
 PairFree will use it and credit you.
 
 PairFree is an independent project. It is not affiliated with or endorsed by SOUNDPEATS, Anker, Samsung, Sony, Bose, Harman (JBL), Apple, Nothing (and its
-CMF brand), Google, QCY, 1MORE, EarFun, Cambridge Audio, Sennheiser, Jabra, Skullcandy, Huawei, Honor, OnePlus, OPPO, Baseus, Dell, Fairphone or Moondrop.
+CMF brand), Google, QCY, 1MORE, EarFun, Cambridge Audio, Sennheiser, Jabra, Skullcandy, Huawei, Honor, OnePlus, OPPO, Baseus, Dell, Fairphone, Moondrop or TOZO.
 
 ## Credits
 

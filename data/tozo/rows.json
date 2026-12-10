@@ -1,0 +1,109 @@
+{
+  "brand": "tozo",
+  "class": "Tozo",
+  "prefix": [
+    "tozo_"
+  ],
+  "strings": {
+    "tozo_group_audio": "Audio & Codec",
+    "tozo_group_device": "Device",
+    "tozo_group_touch_left": "Left earbud",
+    "tozo_group_touch_right": "Right earbud",
+    "tozo_wear_detection": "In-ear detection",
+    "tozo_ldac": "LDAC",
+    "tozo_boot_up_anc": "Remember ANC mode on boot",
+    "tozo_touch_left_single": "Single-click",
+    "tozo_touch_left_double": "Double-click",
+    "tozo_touch_left_triple": "Triple-click",
+    "tozo_touch_left_hold": "Long press",
+    "tozo_touch_right_single": "Single-click",
+    "tozo_touch_right_double": "Double-click",
+    "tozo_touch_right_triple": "Triple-click",
+    "tozo_touch_right_hold": "Long press",
+    "tozo_act_none": "No effect",
+    "tozo_act_play_pause": "Play/Pause",
+    "tozo_act_next": "Next song",
+    "tozo_act_prev": "Previous song",
+    "tozo_act_voice": "Voice assistant",
+    "tozo_act_vol_up": "Volume +",
+    "tozo_act_vol_down": "Volume -",
+    "tozo_act_game": "Game mode switch",
+    "tozo_act_anc": "Switch modes",
+    "tozo_act_normal": "Normal Mode"
+  },
+  "titles": {
+    "tozo_wear_detection": "tozo_wear_detection",
+    "tozo_ldac": "tozo_ldac",
+    "tozo_boot_up_anc": "tozo_boot_up_anc",
+    "tozo_touch_left_single": "tozo_touch_left_single",
+    "tozo_touch_left_double": "tozo_touch_left_double",
+    "tozo_touch_left_triple": "tozo_touch_left_triple",
+    "tozo_touch_left_hold": "tozo_touch_left_hold",
+    "tozo_touch_right_single": "tozo_touch_right_single",
+    "tozo_touch_right_double": "tozo_touch_right_double",
+    "tozo_touch_right_triple": "tozo_touch_right_triple",
+    "tozo_touch_right_hold": "tozo_touch_right_hold"
+  },
+  "title_prefixes": {},
+  "notes": {},
+  "groups": {
+    "tozo_audio": "tozo_group_audio",
+    "tozo_device": "tozo_group_device",
+    "tozo_touch_left": "tozo_group_touch_left",
+    "tozo_touch_right": "tozo_group_touch_right"
+  },
+  "group_notes": {},
+  "options": {
+    "tozo_touch_": {
+      "tozo_act_none": [
+        "tozo_act_none"
+      ],
+      "tozo_act_play_pause": [
+        "tozo_act_play_pause"
+      ],
+      "tozo_act_next": [
+        "tozo_act_next"
+      ],
+      "tozo_act_prev": [
+        "tozo_act_prev"
+      ],
+      "tozo_act_voice": [
+        "tozo_act_voice"
+      ],
+      "tozo_act_vol_up": [
+        "tozo_act_vol_up"
+      ],
+      "tozo_act_vol_down": [
+        "tozo_act_vol_down"
+      ],
+      "tozo_act_game": [
+        "tozo_act_game"
+      ],
+      "tozo_act_anc": [
+        "tozo_act_anc"
+      ],
+      "tozo_act_normal": [
+        "tozo_act_normal"
+      ]
+    }
+  },
+  "option_keys": {},
+  "option_prefixes": {
+    "tozo_touch_": "tozo_touch_"
+  },
+  "action_start": {},
+  "action_stop": {},
+  "levels": {},
+  "links": {},
+  "information_words": [],
+  "behaviours": {},
+  "text_dialogs": {},
+  "confirm": {
+    "choices": {},
+    "actions": {},
+    "harmless": [
+      "tozo_wear_detection",
+      "tozo_boot_up_anc"
+    ]
+  }
+}

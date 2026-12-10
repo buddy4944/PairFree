@@ -275,6 +275,15 @@ BRANDS = [
         ],
         notes="OnePlus and OPPO support is read from HeyMelody (117.6.6), which controls both brands, and was checked against the official app and against PairFree run on virtual earbuds. It has not been tried on real earbuds yet; more settings are not built yet.",
     ),
+    dict(
+        slug="tozo", page="tozo", name="TOZO", app="TOZO",
+        title="Open-source TOZO alternative",
+        lead="PairFree is a free, open-source Android and Windows app that controls TOZO earbuds and headphones without the TOZO app: no account, no internet access.",
+        does=[
+            "SCAFFOLD: what PairFree controls for TOZO.",
+        ],
+        notes="TOZO support is read from the TOZO app. It has not been tried with PairFree on any product yet.",
+    ),
 ]
 
 QUESTIONS = [
